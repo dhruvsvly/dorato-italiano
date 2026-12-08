@@ -1,0 +1,161 @@
+{
+  "name": "Dorato Italiano",
+  "tagline": "A taste of amore",
+  "topMessages": [
+    "Neapolitan-style pizza & pasta, 100% vegetarian",
+    "Open every day, 11 AM to midnight",
+    "Mota Varachha, Surat"
+  ],
+  "hero": {
+    "label": "Neapolitan pizza & pasta, Surat",
+    "title": [
+      "Every slice",
+      "tells a love",
+      "story"
+    ],
+    "text": "Wood-fired Neapolitan pizza, creamy pasta and warm Italian hospitality at Lajamni Chowk, Mota Varachha. Fully vegetarian."
+  },
+  "story": {
+    "label": "Our story",
+    "title": "A little taste of Italy, a whole lot of amore",
+    "paragraphs": [
+      "Dorato Italiano is an Italian ristorante in Mota Varachha, built around one idea: good food should feel like a warm welcome.",
+      "Our pizzas are Neapolitan-style and baked in a wood-fired oven, with a soft, blistered crust. Alongside them you will find creamy pastas, Turkish bread, cocktails and desserts made for sharing.",
+      "We celebrated our first year in October 2026, and every table since has made the story richer. The whole menu is vegetarian, so everyone in the family can order together."
+    ]
+  },
+  "rating": {
+    "score": "4.7",
+    "count": "692",
+    "source": "Google"
+  },
+  "dishes": [
+    {
+      "name": "Dorato Special Pizza",
+      "text": "The house pizza our regulars ask for by name.",
+      "img": "images/dish-special.jpg"
+    },
+    {
+      "name": "Five Cheese Pizza",
+      "text": "Five cheeses melted over a thin Neapolitan base.",
+      "img": "images/dish-cheese.jpg"
+    },
+    {
+      "name": "Peri Peri Pizza",
+      "text": "A little heat for people who like a kick.",
+      "img": "images/dish-peri.jpg"
+    },
+    {
+      "name": "Burrata Pizza",
+      "text": "Creamy burrata on a blistered, chewy crust.",
+      "img": "images/dish-burrata.jpg"
+    },
+    {
+      "name": "Handmade Pasta",
+      "text": "Creamy sauces, fresh herbs and a shower of cheese.",
+      "img": "images/dish-pasta.jpg"
+    },
+    {
+      "name": "Turkish Bread",
+      "text": "Warm, fluffy bread, perfect with a dip to share.",
+      "img": "images/dish-bread.jpg"
+    },
+    {
+      "name": "Cocktails & Mocktails",
+      "text": "Cool, colourful drinks to go with every slice.",
+      "img": "images/dish-drinks.jpg"
+    },
+    {
+      "name": "Sweet Endings",
+      "text": "Warm brownie, ice cream and a chocolate pour.",
+      "img": "images/dish-dessert.jpg"
+    }
+  ],
+  "hours": [
+    {
+      "day": "Monday",
+      "open": "11:00",
+      "close": "24:00"
+    },
+    {
+      "day": "Tuesday",
+      "open": "11:00",
+      "close": "24:00"
+    },
+    {
+      "day": "Wednesday",
+      "open": "11:00",
+      "close": "24:00"
+    },
+    {
+      "day": "Thursday",
+      "open": "11:00",
+      "close": "24:00"
+    },
+    {
+      "day": "Friday",
+      "open": "11:00",
+      "close": "24:00"
+    },
+    {
+      "day": "Saturday",
+      "open": "11:00",
+      "close": "24:00"
+    },
+    {
+      "day": "Sunday",
+      "open": "11:00",
+      "close": "24:00"
+    }
+  ],
+  "contact": {
+    "address": "GF-Shop No. 1, 2, 3, Meridian Business Center (MBC), near Savji Korat Bridge, Lajamni Chowk, opp. Opera Business Hub, Mota Varachha, Surat, Gujarat 394101",
+    "phone": "+919001500107",
+    "phoneDisplay": "+91 90015 00107",
+    "instagram": "doratoitaliano",
+    "lat": 21.2386046,
+    "lng": 72.8894139,
+    "mapsLink": "https://www.google.com/maps/place/Dorato+Italiano/@21.2386046,72.8894139,17z"
+  },
+  "marquee": [
+    "Neapolitan pizza",
+    "Handmade pasta",
+    "Turkish bread",
+    "Sweet endings",
+    "A taste of amore",
+    "100% vegetarian"
+  ],
+  "banner": {
+    "label": "From the oven",
+    "title": "Wood-fired, the Neapolitan way",
+    "text": "Soft puffed crust, a little char, melted cheese. Best eaten straight from the oven, and best shared."
+  },
+  "cuisines": "Italian · American · Turkish · Desserts · Beverages",
+  "inside": {
+    "label": "Inside Dorato",
+    "title": "Pull up a chair",
+    "text": "Green booths, warm lights and an open kitchen with a wood-fired oven. Drag the photos or use the arrows.",
+    "photos": [
+      {
+        "img": "images/in-facade.jpg",
+        "cap": "Our entrance at Lajamni Chowk"
+      },
+      {
+        "img": "images/in-kitchen.jpg",
+        "cap": "The open kitchen and oven"
+      },
+      {
+        "img": "images/in-counter.jpg",
+        "cap": "The counter and green booths"
+      },
+      {
+        "img": "images/in-tables.jpg",
+        "cap": "The dining area"
+      },
+      {
+        "img": "images/in-seating.jpg",
+        "cap": "Cosy corners for sharing"
+      }
+    ]
+  }
+}

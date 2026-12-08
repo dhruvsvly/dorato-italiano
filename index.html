@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dorato Italiano | Neapolitan pizza &amp; pasta in Mota Varachha, Surat</title>
+  <meta name="description" content="Dorato Italiano serves wood-fired Neapolitan-style vegetarian pizza and pasta at Lajamni Chowk, Mota Varachha, Surat. Open daily 11 AM to midnight.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,500;1,600;1,700&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="loader" id="loader"><p class="brand">Dorato<span>Italiano</span></p></div>
+<div class="cursor" id="cursor"><span></span></div>
+
+<svg width="0" height="0" aria-hidden="true" focusable="false">
+  <clipPath id="blob" clipPathUnits="objectBoundingBox">
+    <path d="M0.1,0.1 C0.3,-0.04 0.66,0.02 0.84,0.07 C1.02,0.13 1.02,0.38 0.97,0.58 C0.92,0.8 0.8,1.0 0.55,0.99 C0.3,0.99 0.08,0.93 0.03,0.7 C-0.03,0.48 -0.01,0.22 0.1,0.1 Z"/>
+  </clipPath>
+</svg>
+
+<header class="header" id="header">
+  <div class="topbar"><div class="topbar-msgs" id="topMsgs"></div></div>
+  <nav class="nav container">
+    <a href="#top" class="brand" aria-label="Dorato Italiano home">Dorato<span>Italiano</span></a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+    <ul class="links" id="links">
+      <li><a href="#story">Our story</a></li>
+      <li><a href="#menu">Favourites</a></li>
+      <li><a href="#inside">Inside</a></li>
+      <li><a href="#hours">Hours</a></li>
+      <li><a href="#visit">Find us</a></li>
+      <li><a class="btn btn-small" id="callNav" href="tel:+919001500107">Call to reserve</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <p class="label" id="heroLabel"></p>
+        <h1 id="heroTitle" class="hero-title"></h1>
+        <p class="lead" id="heroText"></p>
+      </div>
+    </div>
+    <div class="hero-photo" data-speed="0.05" id="heroPhoto">
+      <div class="blob">
+        <img id="heroImg" src="images/pizza-cocktail.jpg" alt="Wood-fired pizza and a cocktail at Dorato Italiano">
+        <canvas id="bulge" aria-hidden="true"></canvas>
+      </div>
+      <svg class="badge" id="badge" viewBox="0 0 200 200" aria-hidden="true">
+        <defs><path id="circ" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
+        <circle cx="100" cy="100" r="98" fill="#B8923F"/>
+        <text font-size="15.5" letter-spacing="3.2" fill="#10291F" font-weight="700" font-family="Nunito, sans-serif"><textPath href="#circ">PURE VEG * NEAPOLITAN * WOOD-FIRED * </textPath></text>
+        <text x="100" y="116" text-anchor="middle" font-size="46" fill="#10291F" font-style="italic" font-weight="700" font-family="Cormorant Garamond, serif">DI</text>
+      </svg>
+    </div>
+    <div class="scroll-cue" aria-hidden="true"><span>Scroll</span><i></i></div>
+    <div class="hero-actions">
+      <a href="#menu">Our favourites</a>
+      <a href="#visit">Find us</a>
+      <a id="callHero" href="tel:+919001500107">Call to reserve</a>
+      <a id="heroInsta" target="_blank" rel="noopener" href="#">Instagram</a>
+    </div>
+  </section>
+
+  <!-- RIBBON: speeds up when you scroll -->
+  <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+
+  <!-- STORY -->
+  <section class="band band-cream" id="story">
+    <div class="container story">
+      <div class="story-col left">
+        <div class="px" data-speed="0.07"><figure class="pic arch" data-reveal="img"><img src="images/pizza-pasta.jpg" alt="Neapolitan pizza and pasta"></figure></div>
+        <div class="px small-px" data-speed="-0.05"><figure class="pic round" data-reveal="img"><img src="images/dish-drinks.jpg" alt="Cocktail and mocktail"></figure></div>
+      </div>
+      <div class="story-copy">
+        <p class="label green" id="storyLabel" data-reveal="fade"></p>
+        <h2 class="headline split" id="storyTitle" data-reveal="split"></h2>
+        <div id="storyText"></div>
+        <p class="rating" id="rating" data-reveal="fade"></p>
+      </div>
+      <div class="story-col right">
+        <div class="px" data-speed="-0.06"><figure class="pic round big" data-reveal="img"><img src="images/dessert.jpg" alt="Brownie with ice cream"></figure></div>
+        <div class="px low-px" data-speed="0.05"><figure class="pic soft" data-reveal="img"><img src="images/in-facade.jpg" alt="The Dorato Italiano entrance"></figure></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FULL-BLEED PHOTO BANNER -->
+  <section class="banner">
+    <img class="banner-img" src="images/woodfire.jpg" alt="Pizza coming out of the wood-fired oven" id="bannerImg">
+    <div class="banner-shade"></div>
+    <div class="container banner-copy">
+      <p class="label" id="bannerLabel" data-reveal="fade"></p>
+      <h2 class="headline split" id="bannerTitle" data-reveal="split"></h2>
+      <p class="lead" id="bannerText" data-reveal="fade" style="--d:.2s"></p>
+      <a class="btn btn-light" href="#hours" data-reveal="fade" style="--d:.3s">See opening hours</a>
+    </div>
+  </section>
+
+  <!-- PINNED HORIZONTAL MENU: scroll down, dishes slide sideways -->
+  <section class="hscroll" id="menu">
+    <div class="hscroll-sticky">
+      <div class="hscroll-head">
+        <svg class="curve" viewBox="0 -20 800 175" aria-label="Guest favourites" data-reveal="fade">
+          <path id="arc" d="M 30,140 Q 400,-62 770,140" fill="none"/>
+          <text><textPath href="#arc" startOffset="50%" text-anchor="middle">Guest favourites</textPath></text>
+        </svg>
+        <p class="cuisines" id="cuisines"></p>
+      </div>
+      <div class="hscroll-track" id="dishes"></div>
+      <div class="hscroll-ui">
+        <span class="count"><b id="hsNow">01</b> / <span id="hsTotal">08</span></span>
+        <span class="bar"><i id="hsBar"></i></span>
+        <span class="hint">Keep scrolling</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSIDE: draggable carousel -->
+  <section class="band band-cream" id="inside">
+    <div class="container">
+      <div class="inside-head">
+        <div>
+          <p class="label green" id="insideLabel" data-reveal="fade"></p>
+          <h2 class="headline split" id="insideTitle" data-reveal="split"></h2>
+          <p class="inside-text" id="insideText" data-reveal="fade"></p>
+        </div>
+        <div class="car-btns">
+          <button class="car-btn" id="prev" aria-label="Previous photo">&#8592;</button>
+          <button class="car-btn" id="next" aria-label="Next photo">&#8594;</button>
+        </div>
+      </div>
+    </div>
+    <div class="gallery" id="gallery" tabindex="0" aria-label="Photos of the restaurant"></div>
+  </section>
+
+  <!-- HOURS -->
+  <section class="band band-white" id="hours">
+    <div class="container two-col">
+      <div class="copy">
+        <p class="label green" data-reveal="fade">Opening hours</p>
+        <h2 class="headline split" data-reveal="split">Come hungry, stay late</h2>
+        <p class="status" id="status" data-reveal="fade"></p>
+        <p data-reveal="fade" style="--d:.15s">Lunch, dinner or a late-night pizza, we are open every day of the week.</p>
+      </div>
+      <table class="hours-table" id="hoursTable"><tbody></tbody></table>
+    </div>
+  </section>
+
+  <!-- MAP -->
+  <section class="band band-cream" id="visit">
+    <div class="container">
+      <div class="section-head">
+        <p class="label green" data-reveal="fade">Find us</p>
+        <h2 class="headline split" data-reveal="split">Lajamni Chowk, Mota Varachha</h2>
+        <p id="address" data-reveal="fade"></p>
+      </div>
+      <div class="map" data-reveal="img"><iframe id="mapFrame" title="Map showing Dorato Italiano in Mota Varachha, Surat" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+      <div class="btn-row center"><a class="btn btn-dark" id="directions" target="_blank" rel="noopener" href="#">Get directions</a></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="band band-deep" id="contact">
+    <div class="container contact-grid">
+      <div>
+        <p class="label" data-reveal="fade">Say ciao</p>
+        <h2 class="headline split" data-reveal="split">Book a table or ask us anything</h2>
+        <p class="lead" data-reveal="fade" style="--d:.15s">Call us to reserve, or send a message on Instagram and we will get back to you.</p>
+      </div>
+      <ul class="contact-list">
+        <li data-reveal="fade"><span>Phone</span><a id="phone" href="#"></a></li>
+        <li data-reveal="fade" style="--d:.1s"><span>Instagram</span><a id="insta" target="_blank" rel="noopener" href="#"></a></li>
+        <li data-reveal="fade" style="--d:.2s"><span>Address</span><a id="addr2" target="_blank" rel="noopener" href="#"></a></li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div><p class="brand brand-foot">Dorato<span>Italiano</span></p><p class="tag" id="footTag"></p></div>
+    <p>Mota Varachha, Surat, Gujarat<br>Open daily, 11 AM to 12 AM</p>
+    <p><a id="footInsta" target="_blank" rel="noopener" href="#">Instagram</a><br><a id="footPhone" href="#"></a></p>
+  </div>
+  <p class="giant" aria-hidden="true">Dorato Italiano</p>
+  <p class="copy-line container">&copy; <span id="year"></span> Dorato Italiano. A student website project, not run by the restaurant. Photos from the restaurant's Instagram and Google listing.</p>
+</footer>
+
+<noscript><p style="padding:1rem;text-align:center">Please turn on JavaScript to see the menu and opening hours.</p></noscript>
+<script src="script.js"></script>
+</body>
+</html>
